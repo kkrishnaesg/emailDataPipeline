@@ -1,0 +1,20 @@
+# Secrets / credentials
+.env
+credentials.json
+token.json
+token_default.json
+
+# Data files
+*.csv
+raw_threads/
+Data/
+thread_ids.json
+flag_log.txt
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# OS
+.DS_Store
